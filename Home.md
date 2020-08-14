@@ -1,0 +1,1 @@
+(https://media.discordapp.net/attachments/585999722293231627/742909281245986937/diagrama_de_tempo_pinGonp.jpg?width=892&height=475)
